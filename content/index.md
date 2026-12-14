@@ -19,7 +19,7 @@ description: Computer Science Student at the University of Ottawa
 
 Honors BSc Computer Science, Minor in Philosophy
 
-*Graduating Apr 2026*
+_Graduating Apr 2026_
 
 </div>
 </div>
@@ -32,9 +32,9 @@ Honors BSc Computer Science, Minor in Philosophy
 
 ### Engineering
 
-#### Applied Intuition | Sunnyvale, California | Jul 2026
+#### Applied Intuition | Sunnyvale, California | Jul 2026 - Present
 
-- Incoming July, sensor simulation and world models
+- Robotics Platform
 
 </div>
 </div>
