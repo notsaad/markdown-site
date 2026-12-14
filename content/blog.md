@@ -9,6 +9,6 @@ description: Blog posts by Saad Mazhar
 
 # Blog
 
-{{blog-posts}}
+<!--{{blog-posts}}-->
 
 </div>

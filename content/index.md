@@ -34,7 +34,7 @@ _Graduating Apr 2026_
 
 #### Applied Intuition | Sunnyvale, California | Jul 2026 - Present
 
-- Robotics Platform
+- Robotics
 
 </div>
 </div>
